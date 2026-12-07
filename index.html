@@ -2,28 +2,30 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Jean Neves | Endpoint Security & Systems Engineer</title>
-  <meta name="description" content="Portfolio of Jean Neves, an Endpoint Security & Systems Engineer specializing in Microsoft Intune, Jamf Pro, Windows Autopilot, and cloud security automation.">
-  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Jean Neves | Endpoint Security &amp; AI Systems Engineer</title>
+  <meta name="description" content="Portfolio of Jean Neves — Endpoint Security & Systems Engineer, creator of JN AI Security & AI Hub (ai.jeannevesit.com), specializing in Intune, Jamf Pro, Entra ID, and AI-driven security automation.">
+
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://jeannevesit.com/">
-  <meta property="og:title" content="Jean Neves | Endpoint Security & Systems Engineer">
-  <meta property="og:description" content="Endpoint Security & Systems Engineer and M.S. Cybersecurity student at NYU Tandon. Check out my live automated security orchestration projects.">
+  <meta property="og:title" content="Jean Neves | Endpoint Security & AI Systems Engineer">
+  <meta property="og:description" content="Creator of JN AI — Security & AI Hub (ai.jeannevesit.com). Endpoint Security & Systems Engineer and M.S. Cybersecurity student at NYU Tandon.">
   <meta property="og:image" content="https://jeannevesit.com/avatar.jpg">
 
   <!-- Twitter -->
   <meta property="twitter:card" content="summary_large_image">
   <meta property="twitter:url" content="https://jeannevesit.com/">
-  <meta property="twitter:title" content="Jean Neves | Endpoint Security & Systems Engineer">
-  <meta property="twitter:description" content="Endpoint Security & Systems Engineer and M.S. Cybersecurity student at NYU Tandon. Check out my live automated security orchestration projects.">
+  <meta property="twitter:title" content="Jean Neves | Endpoint Security & AI Systems Engineer">
+  <meta property="twitter:description" content="Creator of JN AI — Security & AI Hub (ai.jeannevesit.com). Endpoint Security & Systems Engineer and M.S. Cybersecurity student at NYU Tandon.">
   <meta property="twitter:image" content="https://jeannevesit.com/avatar.jpg">
 
   <link rel="stylesheet" href="style.css">
   <!-- Fonts & Icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&family=Fira+Code:wght@400;500;600&display=swap" rel="stylesheet">
 </head>
 <body>
 
@@ -32,31 +34,48 @@
     <div class="nav-container">
       <a href="#" class="nav-logo">JN</a>
       <div class="nav-links">
+        <a href="#projects">Projects</a>
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
         <a href="#experience">Experience</a>
         <a href="#certifications">Certifications</a>
+        <a href="https://ai.jeannevesit.com" target="_blank" rel="noopener noreferrer" class="nav-cta">
+          <i class="fa-solid fa-shield-halved"></i> JN AI Hub
+        </a>
       </div>
     </div>
   </nav>
 
-  <!-- Hero Header Section -->
+  <!-- 3D Interactive Hero Header Section -->
   <header class="hero-section">
+    <canvas id="hero-3d-canvas" aria-hidden="true"></canvas>
+    <div class="hero-grid-3d" aria-hidden="true"></div>
+
     <div class="hero-content">
-      <h1>Jean Neves</h1>
-      <h2>Endpoint Security & Systems Engineer</h2>
-      <p class="subtitle">IT Analyst / Team Lead at BTG Pactual • M.S. Cybersecurity at NYU Tandon</p>
-      <div style="margin-bottom: 2rem; font-family: var(--font-code); font-size: 0.9rem;">
-        <a href="https://jeannevesit.com" target="_blank" style="color: var(--cyan); text-decoration: none; transition: var(--transition);"><i class="fa-solid fa-globe"></i> jeannevesit.com</a>
+      <div class="hero-badge">
+        <span class="pulse-dot"></span>
+        NEW FLAGSHIP LIVE · AI.JEANNEVESIT.COM
       </div>
-      
+      <h1>Jean Neves</h1>
+      <h2>Endpoint Security &amp; Systems Engineer</h2>
+      <p class="subtitle">IT Analyst / Team Lead at BTG Pactual • M.S. Cybersecurity at NYU Tandon • Creator of JN AI Security &amp; AI Hub</p>
+
+      <div class="hero-cta-row">
+        <a href="https://ai.jeannevesit.com" target="_blank" rel="noopener noreferrer" class="btn btn-emerald">
+          <i class="fa-solid fa-shield-halved"></i> Launch JN AI Security Hub
+        </a>
+        <a href="#projects" class="btn btn-secondary">
+          <i class="fa-solid fa-layer-group"></i> Explore Projects
+        </a>
+      </div>
+
       <div class="social-links">
-        <a href="https://github.com/jeannevesit" target="_blank" title="GitHub" aria-label="Visit Jean's GitHub Profile"><i class="fa-brands fa-github"></i></a>
-        <a href="https://www.linkedin.com/in/jeannevesit/" target="_blank" title="LinkedIn" aria-label="Visit Jean's LinkedIn Profile"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="https://github.com/jeannevesit" target="_blank" rel="noopener noreferrer" title="GitHub" aria-label="Visit Jean's GitHub Profile"><i class="fa-brands fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/jeannevesit/" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="Visit Jean's LinkedIn Profile"><i class="fa-brands fa-linkedin"></i></a>
         <a href="mailto:jr7020@nyu.edu" title="Email" aria-label="Send Email to Jean"><i class="fa-solid fa-envelope"></i></a>
       </div>
     </div>
+
     <div class="scroll-indicator">
       <span>Scroll to explore</span>
       <i class="fa-solid fa-chevron-down"></i>
@@ -66,97 +85,113 @@
   <!-- Main Container -->
   <main class="main-container">
 
-    <!-- About Me Section -->
-    <section id="about" class="about-section scroll-anchor">
-      <div class="inner-grid">
-        <div class="profile-area">
-          <div class="profile-image-container">
-            <img src="avatar.jpg" alt="Jean Neves" class="profile-image" onerror="this.src='https://api.dicebear.com/7.x/bottts/svg?seed=Jean';">
-          </div>
-          <div class="education-card">
-            <i class="fa-solid fa-graduation-cap"></i>
-            <div>
-              <h3>M.S. Cybersecurity</h3>
-              <p>NYU Tandon School of Engineering</p>
-              <span class="date">Expected Graduation: 2027</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="bio-content">
-          <h2 class="section-title">About Me</h2>
-          <p>
-            Endpoint-focused IT/security professional with 5+ years administering enterprise device fleets end to end — provisioning, compliance, and lifecycle — through Microsoft Intune, Jamf Pro, and Windows Autopilot. Background spans the full endpoint stack: MDM policy and compliance, patch/software deployment (PDQ Deploy), scripting-driven automation, and endpoint-adjacent identity controls (Conditional Access, Entra ID, privileged access).
-          </p>
-          <p>
-            Currently pursuing an M.S. in Cybersecurity at NYU Tandon, where recent project work includes building EDR-triggered endpoint containment and self-remediation tooling. Targeting endpoint security engineering roles where device lifecycle ownership meets detection and response.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <!-- Skills Grid Section -->
-    <section id="skills" class="skills-section">
-      <h2 class="section-title text-center">Core Expertise</h2>
-      <div class="skills-grid">
-        <div class="skill-card">
-          <div class="skill-icon"><i class="fa-solid fa-laptop-shield"></i></div>
-          <h3>Endpoint Security & Management</h3>
-          <p>Microsoft Intune, Jamf Pro, Windows Autopilot, macOS & Windows administration, PDQ Deploy patch/software distribution, and device compliance reporting.</p>
-        </div>
-        <div class="skill-card">
-          <div class="skill-icon"><i class="fa-solid fa-code"></i></div>
-          <h3>Automation & Scripting</h3>
-          <p>PowerShell, Python, Bash — custom endpoint automation scripts, security auditing/reporting queries, and automated deployment tooling.</p>
-        </div>
-        <div class="skill-card">
-          <div class="skill-icon"><i class="fa-solid fa-id-card-clip"></i></div>
-          <h3>Identity & Directory Services</h3>
-          <p>Entra ID, Active Directory, hybrid identity architecture, Conditional Access policies, Group Policy (GPO), and OU structure management.</p>
-        </div>
-        <div class="skill-card">
-          <div class="skill-icon"><i class="fa-solid fa-key"></i></div>
-          <h3>Privileged & Identity Governance</h3>
-          <p>CyberArk PAM, Senha Segura Vaulting, Azure Just-in-Time (JIT) access policies, SailPoint provisioning, and Okta identity integrations.</p>
-        </div>
-        <div class="skill-card">
-          <div class="skill-icon"><i class="fa-solid fa-network-wired"></i></div>
-          <h3>Networking & Security</h3>
-          <p>TCP/IP, DNS, DHCP, VPN (Palo Alto GlobalProtect), Netskope CASB/DLP, Zscaler Secure Web Gateways, and Barracuda WAF rules.</p>
-        </div>
-        <div class="skill-card">
-          <div class="skill-icon"><i class="fa-solid fa-cloud"></i></div>
-          <h3>SaaS & Collaboration Platforms</h3>
-          <p>Microsoft 365, Exchange Online, SharePoint Online, Teams governance, Google Workspace directory, Slack, and Zoom administration.</p>
-        </div>
-        <div class="skill-card">
-          <div class="skill-icon"><i class="fa-solid fa-file-invoice"></i></div>
-          <h3>Ticketing & Documentation</h3>
-          <p>Jira Service Desk, Zendesk ticketing workflows, Confluence documentation, operations runbooks, and SLA compliance standards.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- Selected Projects Section -->
-    <section id="projects" class="projects-section">
+    <!-- Featured Security Projects Section (Flagship First!) -->
+    <section id="projects" class="projects-section reveal">
       <h2 class="section-title">Featured Security Projects</h2>
 
-      <!-- First Project: NevesSec ERCO Endpoint SOAR -->
-      <div class="project-showcase">
+      <!-- #1 FLAGSHIP PROJECT: JN AI — Security & AI Hub -->
+      <div class="project-showcase flagship tilt-3d">
         <div class="project-inner">
           <div class="project-info">
-            <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
-              <span class="project-tag"><i class="fa-solid fa-laptop-medical"></i> Endpoint SOAR</span>
-              <span class="project-tag live-status" style="background: rgba(48, 209, 88, 0.1); border: 1px solid rgba(48, 209, 88, 0.2); color: var(--success);"><span class="pulse-dot"></span> GCP Cloud Active</span>
+            <div class="project-badges">
+              <span class="project-tag flagship-tag"><i class="fa-solid fa-star"></i> Flagship Project</span>
+              <span class="project-tag live-tag live-status"><span class="pulse-dot"></span> Live on Cloudflare Edge</span>
             </div>
-            <h3>NevesSec ERCO: Endpoint Response & Compliance Orchestrator</h3>
+            <h3>JN AI — Security &amp; AI Hub (Web PWA + PC/Mac App)</h3>
+            <p>
+              Built and deployed a full-stack defensive cybersecurity &amp; AI platform running globally on <strong>Cloudflare Workers &amp; Workers AI</strong> — combining a mobile-first <strong>Progressive Web App (PWA)</strong> with a zero-install <strong>Go desktop security &amp; repair console</strong> for Windows, Windows ARM64, and macOS Apple Silicon.
+            </p>
+            <p>
+              Features a <strong>Camera/Screenshot Scam &amp; Phishing Detector</strong> (Meta Llama 3.2 Vision), <strong>Anti-Quishing Safe QR Scanner</strong>, <strong>Zero-Knowledge Password Breach Checker</strong> (local browser SHA-1 k-Anonymity), <strong>Live Wi-Fi / TLS Network X-Ray</strong>, multi-layer <strong>Malware URL &amp; Local File Forensics</strong>, and a <strong>Free Multi-Model AI Assistant</strong> (Llama 3.3 70B, Gemma 4, Qwen Coder) with live web search and hybrid <strong>Cloudflare Turnstile + Google &amp; Microsoft OAuth</strong> access.
+            </p>
+
+            <div class="tech-tags">
+              <span>Cloudflare Workers</span>
+              <span>Workers AI (Llama 3.3 &amp; Vision)</span>
+              <span>Go (Win / ARM64 / macOS)</span>
+              <span>PWA Mobile Toolkit</span>
+              <span>Cloudflare Turnstile</span>
+              <span>Google &amp; Microsoft OAuth</span>
+              <span>HIBP k-Anonymity</span>
+            </div>
+
+            <div class="project-actions">
+              <a href="https://ai.jeannevesit.com" target="_blank" rel="noopener noreferrer" class="btn btn-emerald">
+                <i class="fa-solid fa-rocket"></i> Open Live App (ai.jeannevesit.com)
+              </a>
+              <a href="https://github.com/jeannevesit/jn-cyber-labs" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                <i class="fa-brands fa-github"></i> Source Code
+              </a>
+            </div>
+          </div>
+
+          <!-- 3D Cyber Vault Showcase Visual -->
+          <div class="project-visual">
+            <div class="vault-3d-stage" aria-hidden="true">
+              <div class="vault-ring r1"></div>
+              <div class="vault-ring r2"></div>
+              <div class="vault-ring r3"></div>
+              <div class="vault-core-shield">
+                <svg width="42" height="42" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M18 3L5 8.5V17.5C5 25.4 10.6 31.8 18 34C25.4 31.8 31 25.4 31 17.5V8.5L18 3Z" fill="#072216" stroke="#34D399" stroke-width="2.2"/>
+                  <path d="M13 18.5L16.5 22L23.5 14" stroke="#34D399" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+            </div>
+
+            <div class="flagship-telemetry">
+              <div class="tele-chip">
+                <span>AI Engine</span>
+                Llama 3.3 70B + Vision
+              </div>
+              <div class="tele-chip">
+                <span>Mobile Super-App</span>
+                Scam Cam · Safe QR · Wi-Fi
+              </div>
+              <div class="tele-chip">
+                <span>Hybrid Auth</span>
+                Turnstile + Google / MS
+              </div>
+              <div class="tele-chip">
+                <span>Desktop Agent</span>
+                Go Native (Win &amp; Mac)
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="arch-strip">
+          <div class="arch-box">
+            <div style="font-size: 0.74rem; text-transform: uppercase; letter-spacing: 1px; color: var(--emerald-bright); font-weight: 700;">Global Edge Security &amp; AI Architecture</div>
+            <div class="arch-flow">
+              <span class="arch-node">📱 iPhone/Android PWA &amp; 💻 Go App</span>
+              <span class="arch-arrow">➔</span>
+              <span class="arch-node" style="color: var(--emerald-bright); border-color: rgba(52,211,153,0.35);">🛡️ Turnstile / Google &amp; MS OAuth</span>
+              <span class="arch-arrow">➔</span>
+              <span class="arch-node" style="color: var(--cyan); border-color: rgba(48,213,200,0.35);">⚡ Cloudflare Edge Worker</span>
+              <span class="arch-arrow">➔</span>
+              <span class="arch-node">🧠 Workers AI + 1.1.1.2 Malware DNS + HIBP</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Second Project: NevesSec ERCO Endpoint SOAR -->
+      <div class="project-showcase tilt-3d" style="margin-top: 2.75rem;">
+        <div class="project-inner">
+          <div class="project-info">
+            <div class="project-badges">
+              <span class="project-tag"><i class="fa-solid fa-laptop-medical"></i> Endpoint SOAR</span>
+              <span class="project-tag live-tag live-status"><span class="pulse-dot"></span> GCP Cloud Active</span>
+            </div>
+            <h3>NevesSec ERCO: Endpoint Response &amp; Compliance Orchestrator</h3>
             <p>
               Developed and deployed a dual-mandate Endpoint Detection, Response, and MDM automation gateway that bridges security enforcement with user self-remediation.
             </p>
             <p>
-              Simulates critical EDR alerts (Wazuh/CrowdStrike) executing on endpoints, which trigger automated REST API calls to isolate devices via mock Mobile Device Management (MDM - Jamf/Intune) and suspend SSO sessions in Identity Providers (Google Workspace). Integrates a mobile-responsive employee self-remediation portal where users can scan their own systems, clean threats, and restore network access instantly.
+              Simulates critical EDR alerts (Wazuh/CrowdStrike) executing on endpoints, which trigger automated REST API calls to isolate devices via mock Mobile Device Management (MDM — Jamf/Intune) and suspend SSO sessions in Identity Providers (Google Workspace). Integrates a mobile-responsive employee self-remediation portal where users can scan their own systems, clean threats, and restore network access instantly.
             </p>
-            
+
             <div class="tech-tags">
               <span>Python</span>
               <span>FastAPI</span>
@@ -168,8 +203,8 @@
             </div>
 
             <div class="project-actions">
-              <a href="https://erco.jeannevesit.com" target="_blank" class="btn btn-primary"><i class="fa-solid fa-up-right-from-square"></i> Open Live Portal</a>
-              <a href="https://github.com/jeannevesit/ai-soc-analyst/tree/main/endpoint-soar" target="_blank" class="btn btn-secondary"><i class="fa-brands fa-github"></i> Source Code</a>
+              <a href="https://erco.jeannevesit.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary"><i class="fa-solid fa-up-right-from-square"></i> Open Live Portal</a>
+              <a href="https://github.com/jeannevesit/ai-soc-analyst/tree/main/endpoint-soar" target="_blank" rel="noopener noreferrer" class="btn btn-secondary"><i class="fa-brands fa-github"></i> Source Code</a>
             </div>
           </div>
           <div class="project-visual">
@@ -184,13 +219,13 @@
                 <div class="terminal-line"><span class="t-cyan">erco-soar:~$</span> tail -f data/orchestrator.log</div>
                 <div class="terminal-output">
                   [22:04:12] [EDR_ALERT] CRITICAL CobaltStrike.Beacon on jean-macbook-pro.<br>
-                  [22:04:13] [MDM_API] POST /api/v1/devices/15/isolate -> Status: 202 Accepted.<br>
-                  [22:04:13] [IDP_API] POST /users/jean.neves/suspend -> G-Suite session revoked.
+                  [22:04:13] [MDM_API] POST /api/v1/devices/15/isolate -&gt; Status: 202 Accepted.<br>
+                  [22:04:13] [IDP_API] POST /users/jean.neves/suspend -&gt; G-Suite session revoked.
                 </div>
                 <div class="terminal-output green-text">
                   [22:06:45] [SELF_HEAL] Local scan completed. Malware quarantined.<br>
-                  [22:06:46] [MDM_API] POST /api/v1/devices/15/restore -> Network active.<br>
-                  [22:06:46] [IDP_API] POST /users/jean.neves/unsuspend -> SSO session active.
+                  [22:06:46] [MDM_API] POST /api/v1/devices/15/restore -&gt; Network active.<br>
+                  [22:06:46] [IDP_API] POST /users/jean.neves/unsuspend -&gt; SSO session active.
                 </div>
               </div>
             </div>
@@ -198,22 +233,22 @@
         </div>
       </div>
 
-      <!-- Second Project: NevesSec SOAR Agent -->
-      <div class="project-showcase" style="margin-top: 3rem;">
+      <!-- Third Project: NevesSec SOAR Agent -->
+      <div class="project-showcase tilt-3d" style="margin-top: 2.75rem;">
         <div class="project-inner">
           <div class="project-info">
-            <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+            <div class="project-badges">
               <span class="project-tag"><i class="fa-solid fa-robot"></i> Live AI Project</span>
-              <span class="project-tag live-status" style="background: rgba(48, 209, 88, 0.1); border: 1px solid rgba(48, 209, 88, 0.2); color: var(--success);"><span class="pulse-dot"></span> GCP Cloud Active</span>
+              <span class="project-tag live-tag live-status"><span class="pulse-dot"></span> GCP Cloud Active</span>
             </div>
             <h3>NevesSec: Autonomous AI-Powered SOC Analyst</h3>
             <p>
               Designed and deployed a 24/7 Security Operations Center pipeline in Google Cloud Platform. The system automatically ingests system logs, malicious URLs, and threat telemetry from live honeypots, forwarding them via webhooks to invoke a Gemini AI L2 Analyst agent in n8n.
             </p>
             <p>
-              The AI agent queries VirusTotal, performs automated threat audits, maps attacks to MITRE ATT&CK, blocks threat IPs in Palo Alto firewalls, and updates the custom SIEM dashboard. <strong>Reduces manual alert triage time by 85% and processes up to 100+ telemetry incidents daily.</strong>
+              The AI agent queries VirusTotal, performs automated threat audits, maps attacks to MITRE ATT&amp;CK, blocks threat IPs in Palo Alto firewalls, and updates the custom SIEM dashboard. <strong>Reduces manual alert triage time by 85% and processes up to 100+ telemetry incidents daily.</strong>
             </p>
-            
+
             <div class="tech-tags">
               <span>GCP VM</span>
               <span>Docker Compose</span>
@@ -224,8 +259,8 @@
             </div>
 
             <div class="project-actions">
-              <a href="https://soar.jeannevesit.com" target="_blank" class="btn btn-primary"><i class="fa-solid fa-arrow-up-right-from-square"></i> Open Live Portal</a>
-              <a href="https://github.com/jeannevesit/ai-soc-analyst" target="_blank" class="btn btn-secondary"><i class="fa-brands fa-github"></i> Source Code</a>
+              <a href="https://soar.jeannevesit.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary"><i class="fa-solid fa-arrow-up-right-from-square"></i> Open Live Portal</a>
+              <a href="https://github.com/jeannevesit/ai-soc-analyst" target="_blank" rel="noopener noreferrer" class="btn btn-secondary"><i class="fa-brands fa-github"></i> Source Code</a>
             </div>
           </div>
           <div class="project-visual">
@@ -246,7 +281,7 @@
                 </div>
                 <div class="terminal-line"><span class="t-cyan">JeanNeves-SOC:~$</span> tail -n 2 logs/gemini-analyst.log</div>
                 <div class="terminal-output green-text">
-                  [INFO] Triage successful. MITRE ATT&CK: T1105 Ingress Tool Transfer.<br>
+                  [INFO] Triage successful. MITRE ATT&amp;CK: T1105 Ingress Tool Transfer.<br>
                   [ACTION] Firewall IP blocking triggered. Alert RESOLVED.
                 </div>
               </div>
@@ -254,57 +289,44 @@
           </div>
         </div>
 
-        <!-- Pipeline Architecture & How It Works -->
-        <div class="project-architecture" style="margin-top: 2.5rem; border-top: 1px solid var(--border); padding-top: 2rem; display: flex; flex-direction: column; gap: 1.5rem;">
-          <h4 style="font-size: 1.15rem; font-weight: 700; color: var(--cyan); display: flex; align-items: center; gap: 0.5rem; margin: 0;"><i class="fa-solid fa-circle-nodes"></i> Pipeline Architecture & How It Works</h4>
-          
-          <div style="background: rgba(0,0,0,0.25); border: 1px solid var(--border); padding: 1.5rem; border-radius: 12px; display: flex; flex-direction: column; gap: 1rem; align-items: center;">
+        <div class="arch-strip">
+          <div class="arch-box">
             <div style="font-size: 0.75rem; text-transform: uppercase; letter-spacing: 1px; color: var(--cyan); font-weight: 700;">Real-Time Threat Triage Pipeline</div>
-            <div style="display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 0.75rem; font-size: 0.8rem; font-family: var(--font-code); text-align: center; line-height: 1.4;">
-              <span style="background: rgba(255, 255, 255, 0.03); padding: 0.4rem 0.6rem; border-radius: 6px; border: 1px solid var(--border);">1. Ingestion Feed</span>
-              <span style="color: var(--cyan); font-weight: bold;">➔</span>
-              <span style="background: rgba(255, 255, 255, 0.03); padding: 0.4rem 0.6rem; border-radius: 6px; border: 1px solid var(--border); color: #ff9500;">2. SIEM Console</span>
-              <span style="color: var(--cyan); font-weight: bold;">➔</span>
-              <span style="background: rgba(255, 255, 255, 0.03); padding: 0.4rem 0.6rem; border-radius: 6px; border: 1px solid var(--border);">3. Webhook Trigger</span>
-              <span style="color: var(--cyan); font-weight: bold;">➔</span>
-              <span style="background: rgba(0, 122, 255, 0.1); padding: 0.4rem 0.6rem; border-radius: 6px; border: 1px solid rgba(0, 122, 255, 0.2); color: #0a84ff; font-weight: bold;">4. n8n Task Hub</span>
-              <span style="color: var(--cyan); font-weight: bold;">➔</span>
-              <span style="background: rgba(48, 213, 200, 0.1); padding: 0.4rem 0.6rem; border-radius: 6px; border: 1px solid rgba(48, 213, 200, 0.2); color: var(--cyan); font-weight: bold;">5. Gemini AI Analyst</span>
-              <span style="color: var(--cyan); font-weight: bold;">➔</span>
-              <span style="background: rgba(255, 59, 48, 0.1); padding: 0.4rem 0.6rem; border-radius: 6px; border: 1px solid rgba(255, 59, 48, 0.2); color: #ff453a;">6. Containment / Blocking</span>
-              <span style="color: var(--cyan); font-weight: bold;">➔</span>
-              <span style="background: rgba(52, 199, 89, 0.1); padding: 0.4rem 0.6rem; border-radius: 6px; border: 1px solid rgba(52, 199, 89, 0.2); color: #30d158; font-weight: bold;">7. Resolve Incident</span>
+            <div class="arch-flow">
+              <span class="arch-node">1. Ingestion Feed</span>
+              <span class="arch-arrow">➔</span>
+              <span class="arch-node" style="color: #ff9500;">2. SIEM Console</span>
+              <span class="arch-arrow">➔</span>
+              <span class="arch-node">3. Webhook Trigger</span>
+              <span class="arch-arrow">➔</span>
+              <span class="arch-node" style="color: #0a84ff;">4. n8n Task Hub</span>
+              <span class="arch-arrow">➔</span>
+              <span class="arch-node" style="color: var(--cyan);">5. Gemini AI Analyst</span>
+              <span class="arch-arrow">➔</span>
+              <span class="arch-node" style="color: #ff453a;">6. Containment</span>
+              <span class="arch-arrow">➔</span>
+              <span class="arch-node" style="color: #30d158;">7. Resolved</span>
             </div>
-          </div>
-
-          <div style="display: flex; flex-direction: column; gap: 0.75rem;">
-            <h5 style="font-size: 0.95rem; font-weight: 600; color: var(--text); margin: 0;"><i class="fa-solid fa-play" style="color: var(--cyan); font-size: 0.8rem;"></i> Interactively Trigger the Live AI Agent:</h5>
-            <ol style="color: var(--text-muted); font-size: 0.9rem; line-height: 1.6; padding-left: 1.25rem; display: flex; flex-direction: column; gap: 0.5rem; margin: 0;">
-              <li>Click <strong>Open Live Portal</strong> above to access your custom SIEM dashboard (<code>soar.jeannevesit.com</code>).</li>
-              <li>Under the <strong>Indicator Triage</strong> tab, select an indicator type (URL, IP Address, or Command), paste a test threat value, and click <strong>Submit</strong>.</li>
-              <li>Alternatively, switch to the <strong>Ad-hoc Audit</strong> tab, select <strong>Phishing Email</strong>, paste a suspicious email draft, and click <strong>Run AI Audit</strong>.</li>
-              <li>Watch the <strong>Incident Alerts Queue</strong> list on the left—the alert will load, invoke the n8n webhook, run the Gemini agent, execute the VirusTotal check, trigger the firewall block, and change to <strong>RESOLVED</strong> automatically in 10-15 seconds!</li>
-            </ol>
           </div>
         </div>
       </div>
 
-      <!-- Second Project: NevesSec PAM Simulator -->
-      <div class="project-showcase" style="margin-top: 3rem;">
+      <!-- Fourth Project: NevesSec PAM Simulator (Fixed broken closing div & bold markdown!) -->
+      <div class="project-showcase tilt-3d" style="margin-top: 2.75rem;">
         <div class="project-inner">
           <div class="project-info">
-            <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+            <div class="project-badges">
               <span class="project-tag"><i class="fa-solid fa-user-shield"></i> Live PAM Project</span>
-              <span class="project-tag live-status" style="background: rgba(48, 209, 88, 0.1); border: 1px solid rgba(48, 209, 88, 0.2); color: var(--success);"><span class="pulse-dot"></span> GCP Cloud Active</span>
+              <span class="project-tag live-tag live-status"><span class="pulse-dot"></span> GCP Cloud Active</span>
             </div>
             <h3>NevesSec PAM: Privileged Access Simulator</h3>
             <p>
               Developed and deployed an interactive, zero-standing-privileges (ZSP) access broker and secure credential vault mimicking production PAM operations (CyberArk / Senha Segura).
             </p>
             <p>
-              Implements **AES-256 Fernet encryption** to secure admin passwords at rest, a time-boxed check-out/check-in engine, and a JIT access elevation request workflow with admin approval gating. A background daemon automatically revokes sessions, triggers password auto-rotations on expiry, and maintains a cryptographically separated audit trail.
+              Implements <strong>AES-256 Fernet encryption</strong> to secure admin passwords at rest, a time-boxed check-out/check-in engine, and a JIT access elevation request workflow with admin approval gating. A background daemon automatically revokes sessions, triggers password auto-rotations on expiry, and maintains a cryptographically separated audit trail.
             </p>
-            
+
             <div class="tech-tags">
               <span>Python</span>
               <span>FastAPI</span>
@@ -316,9 +338,11 @@
             </div>
 
             <div class="project-actions">
-              <a href="https://pam.jeannevesit.com" target="_blank" class="btn btn-primary"><i class="fa-solid fa-up-right-from-square"></i> Open Live Portal</a>
-              <a href="https://github.com/jeannevesit/ai-soc-analyst/tree/main/pam-simulator" target="_blank" class="btn btn-secondary"><i class="fa-brands fa-github"></i> Source Code</a>
+              <a href="https://pam.jeannevesit.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary"><i class="fa-solid fa-up-right-from-square"></i> Open Live Portal</a>
+              <a href="https://github.com/jeannevesit/ai-soc-analyst/tree/main/pam-simulator" target="_blank" rel="noopener noreferrer" class="btn btn-secondary"><i class="fa-brands fa-github"></i> Source Code</a>
             </div>
+          </div>
+
           <div class="project-visual">
             <div class="mockup-screen">
               <div class="mockup-header">
@@ -345,11 +369,82 @@
       </div>
     </section>
 
+    <!-- About Me Section -->
+    <section id="about" class="about-section reveal">
+      <div class="inner-grid">
+        <div class="profile-area">
+          <div class="profile-image-container tilt-3d">
+            <img src="avatar.jpg" alt="Jean Neves" class="profile-image" onerror="this.src='https://api.dicebear.com/7.x/bottts/svg?seed=Jean';">
+          </div>
+          <div class="education-card tilt-3d">
+            <i class="fa-solid fa-graduation-cap"></i>
+            <div>
+              <h3>M.S. Cybersecurity</h3>
+              <p>NYU Tandon School of Engineering</p>
+              <span class="date">Expected Graduation: 2027</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="bio-content">
+          <h2 class="section-title">About Me</h2>
+          <p>
+            Endpoint-focused IT &amp; security professional with 5+ years administering enterprise device fleets end to end — provisioning, compliance, and lifecycle — through <strong>Microsoft Intune, Jamf Pro, and Windows Autopilot</strong>. Background spans the full endpoint stack: MDM policy and compliance, patch/software deployment (PDQ Deploy), scripting-driven automation, and endpoint-adjacent identity controls (Conditional Access, Entra ID, privileged access).
+          </p>
+          <p>
+            Currently pursuing an <strong>M.S. in Cybersecurity at NYU Tandon</strong>, where recent engineering work includes launching <strong>JN AI — Security &amp; AI Hub</strong> on Cloudflare Edge alongside EDR-triggered endpoint containment and self-remediation tooling. Targeting endpoint security engineering roles where device lifecycle ownership meets AI-assisted detection and response.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Grid Section -->
+    <section id="skills" class="skills-section reveal">
+      <h2 class="section-title text-center">Core Expertise</h2>
+      <div class="skills-grid">
+        <div class="skill-card tilt-3d">
+          <div class="skill-icon"><i class="fa-solid fa-shield-halved"></i></div>
+          <h3>Endpoint Security &amp; Management</h3>
+          <p>Microsoft Intune, Jamf Pro, Windows Autopilot, macOS &amp; Windows administration, PDQ Deploy patch/software distribution, and device compliance reporting.</p>
+        </div>
+        <div class="skill-card tilt-3d">
+          <div class="skill-icon"><i class="fa-solid fa-code"></i></div>
+          <h3>Automation, AI &amp; Scripting</h3>
+          <p>Go, PowerShell, Python, TypeScript, Bash — Cloudflare Workers AI security apps, custom endpoint remediation tools, and automated auditing pipelines.</p>
+        </div>
+        <div class="skill-card tilt-3d">
+          <div class="skill-icon"><i class="fa-solid fa-id-card-clip"></i></div>
+          <h3>Identity &amp; Directory Services</h3>
+          <p>Entra ID, Active Directory, hybrid identity architecture, Conditional Access policies, OAuth 2.0 / OIDC, Group Policy (GPO), and OU structure management.</p>
+        </div>
+        <div class="skill-card tilt-3d">
+          <div class="skill-icon"><i class="fa-solid fa-key"></i></div>
+          <h3>Privileged &amp; Identity Governance</h3>
+          <p>CyberArk PAM, Senha Segura Vaulting, Azure Just-in-Time (JIT) access policies, SailPoint provisioning, and Okta identity integrations.</p>
+        </div>
+        <div class="skill-card tilt-3d">
+          <div class="skill-icon"><i class="fa-solid fa-network-wired"></i></div>
+          <h3>Networking &amp; Cloud Security</h3>
+          <p>Cloudflare Edge &amp; Zero Trust, TCP/IP, DNS/DMARC, VPN (Palo Alto GlobalProtect), Netskope CASB/DLP, Zscaler Secure Web Gateways, and Barracuda WAF.</p>
+        </div>
+        <div class="skill-card tilt-3d">
+          <div class="skill-icon"><i class="fa-solid fa-cloud"></i></div>
+          <h3>SaaS &amp; Collaboration Platforms</h3>
+          <p>Microsoft 365, Exchange Online, SharePoint Online, Teams governance, Google Workspace directory, Slack, and Zoom administration.</p>
+        </div>
+        <div class="skill-card tilt-3d">
+          <div class="skill-icon"><i class="fa-solid fa-file-invoice"></i></div>
+          <h3>Ticketing &amp; Documentation</h3>
+          <p>Jira Service Desk, Zendesk ticketing workflows, Confluence documentation, operations runbooks, and SLA compliance standards.</p>
+        </div>
+      </div>
+    </section>
+
     <!-- Professional Experience Section -->
-    <section id="experience" class="experience-section">
+    <section id="experience" class="experience-section reveal">
       <h2 class="section-title">Professional Experience</h2>
       <div class="timeline">
-        
+
         <div class="timeline-item">
           <div class="timeline-marker"></div>
           <div class="timeline-content">
@@ -357,7 +452,7 @@
             <h3>IT Analyst / Team Lead</h3>
             <h4 class="company">BTG Pactual <span class="location">• New York, NY</span></h4>
             <div class="timeline-description">
-              <ul style="margin-top: 0.5rem; padding-left: 1.25rem; color: var(--text-muted); line-height: 1.6; display: flex; flex-direction: column; gap: 0.4rem;">
+              <ul>
                 <li>Lead endpoint lifecycle management including Autopilot provisioning, Intune-based device provisioning and policy management, PDQ Deploy software distribution, and device compliance reporting for audit readiness.</li>
                 <li>Serve as primary escalation point for identity, endpoint, and access incidents across global teams, administering Microsoft 365, Exchange Online, Teams, SharePoint, Intune, and Entra ID.</li>
                 <li>Administer Active Directory and Entra ID, managing identity governance, group policies, and access controls across hybrid environments.</li>
@@ -377,7 +472,7 @@
             <h3>Infrastructure Analyst</h3>
             <h4 class="company">SPX Capital <span class="location">• New York, NY</span></h4>
             <div class="timeline-description">
-              <ul style="margin-top: 0.5rem; padding-left: 1.25rem; color: var(--text-muted); line-height: 1.6; display: flex; flex-direction: column; gap: 0.4rem;">
+              <ul>
                 <li>Managed Intune and Jamf MDM environments for a mixed Windows/macOS fleet; enforced least-privilege access and lifecycle-based provisioning policies.</li>
                 <li>Administered Google Workspace and Microsoft 365 tenants for enterprise users, managing licensing, access controls, and user lifecycle operations.</li>
                 <li>Maintained detailed asset inventory and device compliance documentation to support audit readiness and security reviews.</li>
@@ -394,7 +489,7 @@
             <h3>Technology Analyst</h3>
             <h4 class="company">Carnegie Hall <span class="location">• New York, NY</span></h4>
             <div class="timeline-description">
-              <ul style="margin-top: 0.5rem; padding-left: 1.25rem; color: var(--text-muted); line-height: 1.6; display: flex; flex-direction: column; gap: 0.4rem;">
+              <ul>
                 <li>Deployed and maintained macOS endpoints integrated with Active Directory using JAMF; administered Microsoft Intune for Windows endpoint compliance and Autopilot provisioning.</li>
                 <li>Administered CyberArk for privileged access management, securing and governing privileged credentials across the environment.</li>
                 <li>Managed Active Directory and hybrid identity, overseeing user lifecycle, group policies, OU structure, and directory synchronization between on-premises AD and Azure AD.</li>
@@ -414,7 +509,7 @@
             <h3>Monitoring Analyst</h3>
             <h4 class="company">Neogrid <span class="location">• Porto Alegre, Brazil</span></h4>
             <div class="timeline-description">
-              <ul style="margin-top: 0.5rem; padding-left: 1.25rem; color: var(--text-muted); line-height: 1.6; display: flex; flex-direction: column; gap: 0.4rem;">
+              <ul>
                 <li>Monitored end-to-end data pipeline integrity between retail partners and internal applications; queried Oracle Database to troubleshoot discrepancies and support incident investigations.</li>
                 <li>Managed incident tracking via Jira and leveraged Grafana dashboards to monitor system performance and proactively identify anomalies.</li>
               </ul>
@@ -429,7 +524,7 @@
             <h3>IT Support Analyst</h3>
             <h4 class="company">Axur <span class="location">• Porto Alegre, Brazil</span></h4>
             <div class="timeline-description">
-              <ul style="margin-top: 0.5rem; padding-left: 1.25rem; color: var(--text-muted); line-height: 1.6; display: flex; flex-direction: column; gap: 0.4rem;">
+              <ul>
                 <li>Served as the sole IT resource for the organization, owning user support, hardware lifecycle, vendor management, and documentation as the first and only IT stakeholder.</li>
               </ul>
             </div>
@@ -440,14 +535,13 @@
     </section>
 
     <!-- Certifications & Training Section -->
-    <section id="certifications" class="certs-section">
+    <section id="certifications" class="certs-section reveal">
       <h2 class="section-title">Certifications</h2>
-      
-      <!-- Subsection: Featured Security & Identity -->
-      <h3 style="font-size: 1.2rem; color: var(--cyan); margin-bottom: 1.5rem; text-transform: uppercase; letter-spacing: 1px; font-weight: 600;"><i class="fa-solid fa-shield-halved"></i> Featured Security & Identity</h3>
-      <div class="certs-list" style="margin-bottom: 3.5rem;">
-        
-        <div class="cert-item">
+
+      <h3 style="font-size: 1.15rem; color: var(--cyan); margin-bottom: 1.4rem; text-transform: uppercase; letter-spacing: 1px; font-weight: 600;"><i class="fa-solid fa-shield-halved"></i> Featured Security &amp; Identity</h3>
+      <div class="certs-list" style="margin-bottom: 3rem;">
+
+        <div class="cert-item tilt-3d">
           <div class="cert-icon"><i class="fa-solid fa-user-shield"></i></div>
           <div class="cert-details">
             <h3>Microsoft SC-300</h3>
@@ -456,63 +550,62 @@
           </div>
         </div>
 
-        <div class="cert-item">
+        <div class="cert-item tilt-3d">
           <div class="cert-icon"><i class="fa-solid fa-shield-halved"></i></div>
           <div class="cert-details">
             <h3>CompTIA CySA+</h3>
             <p>Cybersecurity Analyst (CS0-004 Exam)</p>
-            <span style="font-size: 0.75rem; color: var(--text-muted);">Verification Code: <a href="http://verify.CompTIA.org" target="_blank" style="color: var(--primary); text-decoration: underline;">f51bdd56a93a4bf2a0c0cbc14ceceaeb</a> • Issued July 2026</span>
+            <span style="font-size: 0.75rem; color: var(--text-muted);">Verification Code: <a href="https://verify.comptia.org" target="_blank" rel="noopener noreferrer" style="color: var(--emerald-bright); text-decoration: underline;">f51bdd56a93a4bf2a0c0cbc14ceceaeb</a> • Issued July 2026</span>
           </div>
         </div>
 
-        <div class="cert-item">
+        <div class="cert-item tilt-3d">
           <div class="cert-icon"><i class="fa-solid fa-key"></i></div>
           <div class="cert-details">
             <h3>Okta Certified Professional</h3>
-            <p>Okta Identity Governance & Directory Integration</p>
+            <p>Okta Identity Governance &amp; Directory Integration</p>
             <span style="font-size: 0.75rem; color: var(--text-muted);">Okta • Issued June 2024</span>
           </div>
         </div>
 
-        <div class="cert-item">
+        <div class="cert-item tilt-3d">
           <div class="cert-icon"><i class="fa-solid fa-lock"></i></div>
           <div class="cert-details">
             <h3>CompTIA Security+</h3>
-            <p>Core Security Operations & Threat Management</p>
-            <span style="font-size: 0.75rem; color: var(--text-muted);">Verification Code: <a href="http://verify.CompTIA.org" target="_blank" style="color: var(--primary); text-decoration: underline;">2d1522ca3e9248cebfeba34447d34898</a> • Issued March 2026</span>
+            <p>Core Security Operations &amp; Threat Management</p>
+            <span style="font-size: 0.75rem; color: var(--text-muted);">Verification Code: <a href="https://verify.comptia.org" target="_blank" rel="noopener noreferrer" style="color: var(--emerald-bright); text-decoration: underline;">2d1522ca3e9248cebfeba34447d34898</a> • Issued March 2026</span>
           </div>
         </div>
 
       </div>
 
-      <!-- Subsection: Systems, Network & Foundations -->
-      <h3 style="font-size: 1.2rem; color: var(--text-muted); margin-bottom: 1.5rem; text-transform: uppercase; letter-spacing: 1px; font-weight: 600;"><i class="fa-solid fa-gears"></i> Systems, Network & Foundations</h3>
+      <h3 style="font-size: 1.15rem; color: var(--text-muted); margin-bottom: 1.4rem; text-transform: uppercase; letter-spacing: 1px; font-weight: 600;"><i class="fa-solid fa-gears"></i> Systems, Network &amp; Foundations</h3>
       <div class="certs-list">
-        
-        <div class="cert-item" style="padding: 1.2rem; background: rgba(255, 255, 255, 0.01);">
-          <div class="cert-icon" style="font-size: 1.5rem;"><i class="fa-solid fa-desktop"></i></div>
+
+        <div class="cert-item tilt-3d" style="padding: 1.2rem;">
+          <div class="cert-icon" style="font-size: 1.4rem;"><i class="fa-solid fa-desktop"></i></div>
           <div class="cert-details">
             <h3 style="font-size: 1rem;">Microsoft MD-102</h3>
-            <p style="font-size: 0.8rem;">Endpoint Administrator Associate</p>
-            <span style="font-size: 0.7rem; color: var(--text-muted);">Microsoft • Issued June 2024</span>
+            <p style="font-size: 0.82rem;">Endpoint Administrator Associate</p>
+            <span style="font-size: 0.72rem; color: var(--text-muted);">Microsoft • Issued June 2024</span>
           </div>
         </div>
 
-        <div class="cert-item" style="padding: 1.2rem; background: rgba(255, 255, 255, 0.01);">
-          <div class="cert-icon" style="font-size: 1.5rem;"><i class="fa-solid fa-certificate"></i></div>
+        <div class="cert-item tilt-3d" style="padding: 1.2rem;">
+          <div class="cert-icon" style="font-size: 1.4rem;"><i class="fa-solid fa-certificate"></i></div>
           <div class="cert-details">
             <h3 style="font-size: 1rem;">Cisco CCNA</h3>
-            <p style="font-size: 0.8rem;">Enterprise Routing & Switching Solutions</p>
-            <span style="font-size: 0.7rem; color: var(--text-muted);">Credential ID: <a href="https://www.credly.com/users/jean-neves" target="_blank" style="color: var(--primary); text-decoration: underline;">7c6391b3-c02d-455d-acc4-e1e096c262e8</a> • Valid to Oct 2028</span>
+            <p style="font-size: 0.82rem;">Enterprise Routing &amp; Switching Solutions</p>
+            <span style="font-size: 0.72rem; color: var(--text-muted);">Credential ID: <a href="https://www.credly.com/users/jean-neves" target="_blank" rel="noopener noreferrer" style="color: var(--emerald-bright); text-decoration: underline;">7c6391b3-c02d-455d-acc4-e1e096c262e8</a> • Valid to Oct 2028</span>
           </div>
         </div>
 
-        <div class="cert-item" style="padding: 1.2rem; background: rgba(255, 255, 255, 0.01);">
-          <div class="cert-icon" style="font-size: 1.5rem;"><i class="fa-brands fa-linux"></i></div>
+        <div class="cert-item tilt-3d" style="padding: 1.2rem;">
+          <div class="cert-icon" style="font-size: 1.4rem;"><i class="fa-brands fa-linux"></i></div>
           <div class="cert-details">
             <h3 style="font-size: 1rem;">LPI Linux Essentials</h3>
-            <p style="font-size: 0.8rem;">Linux System Administration</p>
-            <span style="font-size: 0.7rem; color: var(--text-muted);">Issued June 2020</span>
+            <p style="font-size: 0.82rem;">Linux System Administration</p>
+            <span style="font-size: 0.72rem; color: var(--text-muted);">Issued June 2020</span>
           </div>
         </div>
       </div>
@@ -523,10 +616,184 @@
   <!-- Footer Section -->
   <footer>
     <div class="footer-content">
-      <p>&copy; 2026 Jean Neves. Managed with GitHub Pages.</p>
-      <p class="footer-sub">Designed using HTML5, Vanilla CSS & Outfit Typography.</p>
+      <p>&copy; 2026 Jean Neves · <a href="https://ai.jeannevesit.com" target="_blank" rel="noopener noreferrer" style="color: var(--emerald-bright);">JN AI Security Hub ↗</a></p>
+      <p class="footer-sub">Engineered with HTML5, Vanilla CSS 3D &amp; Interactive Canvas Geometry.</p>
     </div>
   </footer>
+
+  <script>
+    // 1. Lightweight 60fps 3D Cyber-Polyhedron & Particle Field in Hero Canvas
+    (function () {
+      const canvas = document.getElementById('hero-3d-canvas');
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+      if (!ctx) return;
+
+      const reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      let w = 0, h = 0, dpr = 1;
+      let mouseX = 0, mouseY = 0, targetX = 0, targetY = 0;
+
+      function resize() {
+        dpr = Math.min(window.devicePixelRatio || 1, 2);
+        w = canvas.clientWidth || window.innerWidth;
+        h = canvas.clientHeight || window.innerHeight;
+        canvas.width = Math.floor(w * dpr);
+        canvas.height = Math.floor(h * dpr);
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      }
+      resize();
+      window.addEventListener('resize', resize);
+
+      window.addEventListener('mousemove', (e) => {
+        targetX = (e.clientX / Math.max(w, 1) - 0.5) * 0.9;
+        targetY = (e.clientY / Math.max(h, 1) - 0.5) * 0.9;
+      }, { passive: true });
+
+      // Generate 3D icosahedron vertices + edges + floating starfield nodes
+      const phi = (1 + Math.sqrt(5)) / 2;
+      const rawVerts = [
+        [-1, phi, 0], [1, phi, 0], [-1, -phi, 0], [1, -phi, 0],
+        [0, -1, phi], [0, 1, phi], [0, -1, -phi], [0, 1, -phi],
+        [phi, 0, -1], [phi, 0, 1], [-phi, 0, -1], [-phi, 0, 1],
+      ];
+      const verts = rawVerts.map(([x, y, z]) => {
+        const len = Math.hypot(x, y, z);
+        return { x: x / len, y: y / len, z: z / len };
+      });
+      const edges = [];
+      for (let i = 0; i < verts.length; i++) {
+        for (let j = i + 1; j < verts.length; j++) {
+          const d = Math.hypot(verts[i].x - verts[j].x, verts[i].y - verts[j].y, verts[i].z - verts[j].z);
+          if (d < 1.15) edges.push([i, j]);
+        }
+      }
+
+      const nodes = Array.from({ length: 42 }, (_, idx) => {
+        const theta = (idx * 2.39996) % (Math.PI * 2);
+        const radius = 1.45 + (idx % 7) * 0.28;
+        const y = ((idx / 42) - 0.5) * 2.4;
+        return { x: Math.cos(theta) * radius, y, z: Math.sin(theta) * radius, size: 1.5 + (idx % 3) * 0.7 };
+      });
+
+      function rotate3D(p, rx, ry) {
+        const cy = Math.cos(ry), sy = Math.sin(ry);
+        const x1 = p.x * cy - p.z * sy;
+        const z1 = p.x * sy + p.z * cy;
+        const cx = Math.cos(rx), sx = Math.sin(rx);
+        const y2 = p.y * cx - z1 * sx;
+        const z2 = p.y * sx + z1 * cx;
+        return { x: x1, y: y2, z: z2 };
+      }
+
+      let t = 0;
+      function draw() {
+        ctx.clearRect(0, 0, w, h);
+        mouseX += (targetX - mouseX) * 0.04;
+        mouseY += (targetY - mouseY) * 0.04;
+
+        const rx = 0.35 + mouseY * 0.65 + t * 0.22;
+        const ry = mouseX * 0.85 + t * 0.38;
+        const scale = Math.min(w, h) * (w < 640 ? 0.31 : 0.29);
+        const fov = 4.2;
+        const cx = w * 0.5;
+        const cy = h * 0.48;
+
+        // Project polyhedron
+        const proj = verts.map((v) => {
+          const r = rotate3D(v, rx, ry);
+          const p = fov / (fov - r.z);
+          return { x: cx + r.x * scale * p, y: cy + r.y * scale * p, z: r.z, p };
+        });
+
+        // Draw polyhedron wireframe edges
+        edges.forEach(([a, b]) => {
+          const pa = proj[a], pb = proj[b];
+          const depthAlpha = Math.max(0.08, Math.min(0.45, ((pa.z + pb.z) * 0.5 + 1.2) * 0.2));
+          ctx.beginPath();
+          ctx.moveTo(pa.x, pa.y);
+          ctx.lineTo(pb.x, pb.y);
+          ctx.strokeStyle = 'rgba(52, 211, 153, ' + depthAlpha.toFixed(3) + ')';
+          ctx.lineWidth = 1.2;
+          ctx.stroke();
+        });
+
+        // Draw glowing vertices
+        proj.forEach((pt) => {
+          const alpha = Math.max(0.18, Math.min(0.85, (pt.z + 1.2) * 0.38));
+          ctx.beginPath();
+          ctx.arc(pt.x, pt.y, 2.4 * pt.p, 0, Math.PI * 2);
+          ctx.fillStyle = 'rgba(48, 213, 200, ' + alpha.toFixed(3) + ')';
+          ctx.fill();
+        });
+
+        // Draw outer 3D orbital nodes
+        nodes.forEach((n, i) => {
+          const r = rotate3D(n, rx * 0.45, -ry * 0.55);
+          const p = fov / (fov - r.z * 0.65);
+          const sx = cx + r.x * scale * 1.18 * p;
+          const sy = cy + r.y * scale * 0.95 * p;
+          const alpha = Math.max(0.08, Math.min(0.55, (r.z + 2) * 0.14));
+          ctx.beginPath();
+          ctx.arc(sx, sy, n.size * p * 0.75, 0, Math.PI * 2);
+          ctx.fillStyle = i % 2 === 0
+            ? 'rgba(52, 211, 153, ' + alpha.toFixed(3) + ')'
+            : 'rgba(10, 132, 255, ' + alpha.toFixed(3) + ')';
+          ctx.fill();
+        });
+
+        if (!reducedMotion) {
+          t += 0.008;
+          requestAnimationFrame(draw);
+        }
+      }
+      draw();
+    })();
+
+    // 2. Smooth 3D Mouse Tilt + Specular Glare on Desktop Cards
+    (function () {
+      const canHover = window.matchMedia && window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+      const reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (!canHover || reducedMotion) return;
+
+      document.querySelectorAll('.tilt-3d').forEach((card) => {
+        const isLarge = card.classList.contains('project-showcase');
+        const maxTilt = isLarge ? 3.2 : 6.5;
+
+        card.addEventListener('mousemove', (e) => {
+          const rect = card.getBoundingClientRect();
+          const px = (e.clientX - rect.left) / rect.width;
+          const py = (e.clientY - rect.top) / rect.height;
+          const rotY = (px - 0.5) * maxTilt * 2;
+          const rotX = (0.5 - py) * maxTilt * 2;
+          card.style.setProperty('--mx', (px * 100).toFixed(1) + '%');
+          card.style.setProperty('--my', (py * 100).toFixed(1) + '%');
+          card.style.transform = 'perspective(1100px) rotateX(' + rotX.toFixed(2) + 'deg) rotateY(' + rotY.toFixed(2) + 'deg) translateY(-3px)';
+        });
+
+        card.addEventListener('mouseleave', () => {
+          card.style.transform = '';
+        });
+      });
+    })();
+
+    // 3. Smooth Section Reveal Observer
+    (function () {
+      const items = document.querySelectorAll('.reveal');
+      if (!('IntersectionObserver' in window)) {
+        items.forEach((el) => el.classList.add('is-visible'));
+        return;
+      }
+      const obs = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            obs.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.08 });
+      items.forEach((el) => obs.observe(el));
+    })();
+  </script>
 
 </body>
 </html>
